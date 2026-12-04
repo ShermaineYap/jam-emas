@@ -6,6 +6,8 @@ Jam Emas is a free web app for people in Malaysia who have just been scammed, an
 
 Nothing you type leaves your phone. There is no account, no server, no tracking and no AI model. It works offline after the first visit.
 
+**Live:** https://jam-emas.vercel.app · **Demo video:** [docs/jam-emas-demo.mp4](docs/jam-emas-demo.mp4)
+
 Built for [SafeSpace Hacks](https://safespace-hacks.devpost.com/) (Oct–Dec 2026).
 
 ## Why
@@ -45,6 +47,7 @@ python3 -I tests/e2e.py http://localhost:4173   # after serving out/ on port 417
 ## Testing
 
 - 17 unit tests on step ordering, phases, the call script and the hotline data.
+- Lighthouse (mobile, live): accessibility 100, performance 99, best practices 96, SEO 100.
 - 14 end-to-end checks in Playwright on a phone viewport: a normal case, a confusing case, a failure case, every triage path, helper mode, Malay, the example, clearing, the back button, larger text, keyboard-only use, offline use, no outside network requests, and axe-core WCAG 2.2 AA checks on every screen.
 
 ## Limitations
