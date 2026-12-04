@@ -1,0 +1,28 @@
+{
+  "name": "jam-emas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jam Emas (Golden Hour): a first-hour guide for people in Malaysia who have just been scammed, and the people helping them.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/precache.mjs",
+    "start": "npx serve out -l 3000",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "axe-core": "4.14.1",
+    "typescript": "^5",
+    "vitest": "5.1.2"
+  }
+}
